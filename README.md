@@ -27,6 +27,11 @@
   <a href="#-faq">FAQ</a>
 </p>
 
+<p align="center">
+  🛠️ Want a skill for your own task? Try the free <a href="https://sumit-sakarkar.github.io/claude-skill-builder/"><b>Claude Skill Builder</b></a>: turn a prompt into a security-checked Claude skill. More skills: <a href="https://sumit-sakarkar.github.io/">sumit-sakarkar.github.io</a>
+</p>
+
+
 ---
 
 > **Not legal advice.** This skill gives general information and checklists. Immigration outcomes depend on facts it can't see. Always confirm with an immigration attorney, your employer's counsel or your school's DSO before you file or travel.
